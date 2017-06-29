@@ -5,11 +5,11 @@ This is a list of things you should know it exists.
 ## TPT administration
 
 - [Eole](https://eole.telecom-paristech.fr/accueil.php): TPT intranet (_in french_)
-- [Zimbra](https://z.mines-telecom.fr/zimbra/mail): TPT webmail (_multilingual_)
+- [Zimbra](https://z.mines-telecom.fr/zimbra/mail): TPT webmail
 - [Min&Tel](https://mintel.imt.fr): another TPT intranet (_in french_)
     - This is where you can declare your holidays.
-- [TPT](https://www.telecom-paristech.fr/eng): TPT public website (_in french/english_)
-    - You can find some accomodation informations.
+- [TPT](https://www.telecom-paristech.fr/eng): TPT public website
+    - You can find some informations about accomodation, healthcare, cost of living, ...
 - [IDS](https://intranet.tsi.telecom-paristech.fr/): IDS department intranet (_in french_)
 
 ## TPT cluster ressources
@@ -20,6 +20,15 @@ This is a list of things you should know it exists.
     - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
 - [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue
     - Please read the doc before using it ! (_in french_)
+
+## TPT Account
+- [DSI](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question about your account, your desktop, ...
+- Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`
+    - GitHub can also [host](https://pages.github.com/) your personal website at `https://your_github_login.github.io/`
+- Home: Your home directory is accessible from most machines in TPT, but its size is limited to ~8 Gbytes
+- More space: You can ask the DSI for more space on your local desktop, or on a shared directory in `/tsi/doctorants/your_login`
+- [Wifi connection](https://www.telecom-paristech.fr/vivre-ecole/services-numeriques-dsi/connexion-au-reseau-sans-fil.html): To setup wifi in TPT (_in french_)
+    - You can also use your email address (`name.surname@telecom-paristech.fr`) and your TPT password to connect to the `eduroam` wifi, available in most french universities.
 
 ## Working tools
 
