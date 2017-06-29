@@ -3,7 +3,6 @@
 This is a list of things you should know it exists.
 
 ## TPT administration
-
 - [Eole](https://eole.telecom-paristech.fr/accueil.php): TPT intranet (_in french_)
 - [Zimbra](https://z.mines-telecom.fr/zimbra/mail): TPT webmail
 - [Min&Tel](https://mintel.imt.fr): another TPT intranet (_in french_)
@@ -12,16 +11,7 @@ This is a list of things you should know it exists.
     - You can find some informations about accomodation, healthcare, cost of living, ...
 - [IDS](https://intranet.tsi.telecom-paristech.fr/): IDS department intranet (_in french_)
 
-## TPT cluster ressources
-
-- [Infres cluster](https://services.infres.enst.fr/cpu/): List of machines you can access by ssh, without any queuing system
-    - lame10-16: You have your home folder unchanged, so it's very easy to use.
-    - lame17-19: You need to install what you need, your home is not accessible.
-    - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
-- [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue
-    - Please read the doc before using it ! (_in french_)
-
-## TPT Account
+## TPT account
 - [DSI](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question about your account, your desktop, ...
 - Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`
     - GitHub can also [host](https://pages.github.com/) your personal website at `https://your_github_login.github.io/`
@@ -30,8 +20,19 @@ This is a list of things you should know it exists.
 - [Wifi connection](https://www.telecom-paristech.fr/vivre-ecole/services-numeriques-dsi/connexion-au-reseau-sans-fil.html): To setup wifi in TPT (_in french_)
     - You can also use your email address (`name.surname@telecom-paristech.fr`) and your TPT password to connect to the `eduroam` wifi, available in most french universities.
 
-## Working tools
+## TPT ssh and clusters
+- SSH:
+    - To access TPT by SSH from outside TPT, use `ssh your_login@ssh.enst.fr`; you are now "inside".
+    - To access a specific machine, e.g. lame10, use `ssh your_login@lame10`. Note that you need to be "inside" TPT.
+    - To do both step in one, you can easily [redirect](https://superuser.com/a/170592/601170) your ssh (_Linux_).
+- [Infres cluster](https://services.infres.enst.fr/cpu/): List of machines you can access by ssh, without any queuing system.
+    - lame10-16: You have your home folder unchanged, so it's very easy to use.
+    - lame17-19: You need to install what you need, your home is not accessible.
+    - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
+- [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue
+    - Please read the doc before using it ! (_in french_)
 
+## Working tools
 - [Git](https://git-scm.com/): Must-have version control tool
     - [Tutorial](https://git-scm.com/docs/gittutorial), [Cheat-sheet](https://www.git-tower.com/blog/git-cheat-sheet/), [Development workflow](https://docs.scipy.org/doc/numpy/dev/gitwash/development_workflow.html)
 - [GitHub](https://github.com/): Host your git repositories online. 
@@ -39,7 +40,6 @@ This is a list of things you should know it exists.
 - [Linux commands](https://github.com/jlevy/the-art-of-command-line/blob/master/README.md): Selection of notes and tips on using the command-line.
 
 ## Python tools
-
 - [Anaconda](https://www.continuum.io/downloads): A good way to have everything you need for python
     - [Miniconda](https://conda.io/miniconda.html): To have the conda package manager, but not all the default packages of Anaconda
 - [Windows binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/): Unofficial packages compiled for Windows.
