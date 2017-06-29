@@ -1,1 +1,1 @@
-Please edit this wiki if you have useful links to share
+Please [edit this wiki](https://github.com/TomDLT/TPT/wiki/Home/_edit) if you have useful links to share
