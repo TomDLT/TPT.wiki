@@ -38,6 +38,7 @@ This is a list of things you should know it exists.
 - [GitHub](https://github.com/): Host your git repositories online. 
     - As a student/academic, you can ask for a [free developer plan](https://education.github.com/pack), to have unlimited private repos.
 - [Linux commands](https://github.com/jlevy/the-art-of-command-line/blob/master/README.md): Selection of notes and tips on using the command-line.
+    - [Shell command explained](https://explainshell.com/)
 
 ## Python tools
 - [Anaconda](https://www.continuum.io/downloads): A good way to have everything you need for python
@@ -50,3 +51,6 @@ This is a list of things you should know it exists.
 - Editors: sublime_text/atom, spyder/pycharm (Matlab style)
 - Awesomeness: [list of links](https://github.com/kirang89/pycrumbs)
 
+## Research tools
+- [Free Papers](http://sci-hub.cc/): Easily access most scientific papers
+- [Free books](http://gen.lib.rus.ec/): Easily access most scientific books
