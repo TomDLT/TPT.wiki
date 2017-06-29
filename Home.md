@@ -52,5 +52,5 @@ This is a list of things you should know it exists.
 - Awesomeness: [list of links](https://github.com/kirang89/pycrumbs)
 
 ## Research tools
-- [Free Papers](http://sci-hub.cc/): Easily access most scientific papers
-- [Free books](http://gen.lib.rus.ec/): Easily access most scientific books
+- [Sci-Hub](http://sci-hub.cc/): Free access to most scientific papers
+- [Libgen](http://gen.lib.rus.ec/): Free access to most scientific books
