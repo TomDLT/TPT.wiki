@@ -1,1 +1,43 @@
 Welcome to the TPT wiki!
+
+This is a fuzzy list of things you should know it exists.
+
+## TPT administration
+
+- [Eole](https://eole.telecom-paristech.fr/accueil.php): TPT intranet (_in french_)
+- [Zimbra](https://z.mines-telecom.fr/zimbra/mail): TPT webmail (_multilingual_)
+- [Min&Tel](https://mintel.imt.fr): another TPT intranet (_in french_)
+    - This is where you can declare your holidays.
+- [TPT](https://www.telecom-paristech.fr/eng): TPT public website (_in french/english_)
+    - You can find some accomodation informations.
+- [IDS](https://intranet.tsi.telecom-paristech.fr/): IDS department intranet (_in french_)
+
+## TPT cluster ressources
+
+- [Infres cluster](https://services.infres.enst.fr/cpu/): List of machines you can access by ssh, without any queuing system
+    - lame10-16: You have your home folder unchanged, so it's very easy to use.
+    - lame17-19: You need to install what you need, your home is not accessible.
+    - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
+    
+- [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue
+    - Please read the doc before using it ! (_in french_)
+
+## Working tools
+
+- [Git](https://git-scm.com/): Version control tool, to share code, save code, revert changes, ...
+    - [Tutorial](https://git-scm.com/docs/gittutorial), [Cheat-sheet](https://www.git-tower.com/blog/git-cheat-sheet/), [Development workflow](https://docs.scipy.org/doc/numpy/dev/gitwash/development_workflow.html)
+- [GitHub](https://github.com/): Host your git repositories online. 
+    - As a student/academic, you can ask for a [free developer plan](https://education.github.com/pack), to have unlimited private repos.
+- [Linux commands](https://github.com/jlevy/the-art-of-command-line/blob/master/README.md): Selection of notes and tips on using the command-line.
+
+## Python tools
+
+- [Anaconda](https://www.continuum.io/downloads): A good way to have everything you need for python
+- [Miniconda](https://conda.io/miniconda.html): To have the conda package manager, but not all the default packages of Anaconda
+- [Windows binaries]: [This page](http://www.lfd.uci.edu/~gohlke/pythonlibs/) can save you.
+- Scientific basic packages: ipython, numpy, ccipy, pandas, jupyter, matplotlib, scikit-learn
+    - [Cheat-sheet](https://ipgp.github.io/scientific_python_cheat_sheet/), [Scipy lectures](http://www.scipy-lectures.org/), [Numpy for Matlab users](http://scipy.github.io/old-wiki/pages/NumPy_for_Matlab_Users)
+- Editing tools: pep8, flake8, yapf
+- Profiling: snakeviz, line-profiler, memory-profiler
+- Editors: sublime text, atom, spyder, pycharm
+
