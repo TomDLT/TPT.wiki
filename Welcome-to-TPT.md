@@ -1,4 +1,4 @@
-This is a fuzzy list of things you should know it exists.
+This is a list of things you should know it exists.
 
 ## TPT administration
 
