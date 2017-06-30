@@ -12,7 +12,8 @@ This is a list of things you should know it exists.
 - [IDS](https://intranet.tsi.telecom-paristech.fr/): IDS department intranet (_in french_)
 
 ## TPT account
-- [DSI](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question about your account, your desktop, ...
+- [DSI](https://www.telecom-paristech.fr/vivre-ecole/services-numeriques-dsi.html): Many information about the services of the DSI (_in french_)
+- [SOS](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question to the DSI about your account, your desktop, the wifi, ... 
 - Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`
     - GitHub can also [host](https://pages.github.com/) your personal website at `https://your_github_login.github.io/`
 - Home: Your home directory is accessible from most machines in TPT, but its size is limited to ~8 Gbytes
@@ -37,6 +38,7 @@ This is a list of things you should know it exists.
     - [Tutorial](https://git-scm.com/docs/gittutorial), [Cheat-sheet](https://www.git-tower.com/blog/git-cheat-sheet/), [Development workflow](https://docs.scipy.org/doc/numpy/dev/gitwash/development_workflow.html)
 - [GitHub](https://github.com/): Host your git repositories online. 
     - As a student/academic, you can ask for a [free developer plan](https://education.github.com/pack), to have unlimited private repos.
+    - Alternatively, you can use [GitLab](https://gitlab.telecom-paristech.fr/users/sign_in), hosted by TPT (you need to raise a [sos ticket](https://sos.telecom-paristech.fr/front/helpdesk.public.php) to create a project)
 - [Linux commands](https://github.com/jlevy/the-art-of-command-line/blob/master/README.md): Selection of notes and tips on using the command-line.
     - [Shell command explained](https://explainshell.com/)
 
