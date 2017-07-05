@@ -12,6 +12,7 @@ This is a list of things you should know it exists.
 - [IDS](https://intranet.tsi.telecom-paristech.fr/): IDS department intranet (_in french_)
 
 ## TPT account
+- [Your account](https://moncompte.telecom-paristech.fr//mon_compte/): Some information about your TPT account (_in french_)
 - [DSI](https://www.telecom-paristech.fr/vivre-ecole/services-numeriques-dsi.html): Many information about the services of the DSI (_in french_)
 - [SOS](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question to the DSI about your account, your desktop, the wifi, ... 
 - Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`
