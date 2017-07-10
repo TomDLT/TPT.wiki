@@ -15,7 +15,7 @@ This is a list of things you should know it exists.
 - [Your account](https://moncompte.telecom-paristech.fr//mon_compte/): Some information about your TPT account (_in french_)
 - [DSI](https://www.telecom-paristech.fr/vivre-ecole/services-numeriques-dsi.html): Many information about the services of the DSI (the IT department) (_in french_)
 - [SOS](https://sos.telecom-paristech.fr/front/helpdesk.public.php): You can ask any question to the DSI about your account, your desktop, the wifi, ... 
-- Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`
+- Personal website: The DSI can host your personal website at `https://perso.telecom-paristech.fr/your_login`. Activate it from [your account](https://moncompte.telecom-paristech.fr//mon_compte/), and store the files in `~/public_html`.
     - GitHub can also [host](https://pages.github.com/) your personal website at `https://your_github_login.github.io/`
 - Home: Your home directory is accessible from most machines in TPT, but its size is limited to ~8 Gbytes
 - More space: You can ask the DSI for more space on your local desktop, or on a shared directory in `/tsi/doctorants/your_login`
