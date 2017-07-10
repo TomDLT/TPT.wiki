@@ -1,4 +1,4 @@
-# Welcome to Telecom
+# Welcome to Telecom ParisTech
 
 This is a list of things you should know it exists.
 
