@@ -31,7 +31,7 @@ This is a list of things you should know it exists.
     - lame10-16: You have your home folder unchanged, so it's very easy to use.
     - lame17-19: You need to install what you need, your home is not accessible.
     - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
-- [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue
+- [IDS cluster](http://www.cluster.enst.fr/): A cluster you can access by ssh, but you need to use the queue.
     - Please read the doc before using it ! (_in french_)
 
 ## Working tools
