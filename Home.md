@@ -27,7 +27,7 @@ This is a list of things you should know it exists.
     - To access TPT by SSH from outside TPT, use `ssh your_login@ssh.enst.fr`; you are now "inside".
     - To access a specific machine, e.g. lame10, use `ssh your_login@lame10`. Note that you need to be "inside" TPT.
     - To do both step in one, you can easily [redirect](https://superuser.com/a/170592/601170) your ssh (_Linux_).
-- [Infres cluster](https://services.infres.enst.fr/cpu/): List of machines you can access by ssh, without any queuing system.
+- [Infres cluster](https://services.infres.enst.fr/cpu/): A list of machines you can access by ssh, without any queuing system.
     - lame10-16: You have your home folder unchanged, so it's very easy to use.
     - lame17-19: You need to install what you need, your home is not accessible.
     - lame20-22: You can book these machines on [this wesite](https://reservation.r2.enst.fr/app/Web/view-schedule.php).
