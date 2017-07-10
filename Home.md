@@ -57,3 +57,6 @@ This is a list of things you should know it exists.
 ## Research tools
 - [Sci-Hub](http://sci-hub.cc/): Free access to most scientific papers
 - [Libgen](http://gen.lib.rus.ec/): Free access to most scientific books
+
+## LateX tools
+- [Detexify](http://detexify.kirelabs.org/classify.html): Find the latex command for a rare symbol, from drawing
