@@ -44,6 +44,7 @@ This is a list of things you should know it exists.
     - Alternatively, you can use [GitLab](https://gitlab.telecom-paristech.fr/users/sign_in), hosted by TPT (you need to raise a [sos ticket](https://sos.telecom-paristech.fr/front/helpdesk.public.php) to create a project)
 - [Linux commands](https://github.com/jlevy/the-art-of-command-line/blob/master/README.md): Selection of notes and tips on using the command-line.
     - [Shell command explained](https://explainshell.com/)
+- [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh): Customize your shell to have colors, current git branch, current environnement, ...
 
 ## Python tools
 - [Anaconda](https://www.continuum.io/downloads): A good way to have everything you need for python
